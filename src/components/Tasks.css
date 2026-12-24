@@ -1,0 +1,194 @@
+.status {
+  display: flex;
+  flex-wrap: wrap;
+  border-radius: 10px;
+  margin: 15px 0;
+  justify-content: center;
+  gap: 20px;
+}
+.status span {
+  width: calc((100% / 3) - 14px);
+  padding: 20px;
+  border-radius: 50px;
+  background-color: red;
+  text-wrap: nowrap;
+  min-width: 230px;
+  display: flex;
+  justify-content: space-between;
+}
+.status span div:nth-child(2) {
+  color: black;
+}
+@media (max-width: 850px) {
+  .status span {
+    width: calc((100% / 2) - 10px);
+  }
+}
+@media (max-width: 560px) {
+  .status span {
+    width: 100%;
+  }
+}
+.status span:nth-child(1) {
+  background-color: #edeff3;
+  color: #3b5bdbb3;
+}
+.status span:nth-child(2) {
+  background-color: #1f7a5640;
+  color: #1f7a56cf;
+}
+.status span:nth-child(3) {
+  background-color: #9a5b123d;
+  color: #9a5b12ba;
+}
+.add-container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.add-container input {
+  padding: 15px;
+  border-radius: 15px;
+  width: 250px;
+  width: calc(100% - 80px);
+  border: 2px solid #e4e8ef;
+}
+.add-container input:focus {
+  outline: none;
+}
+.add-container button {
+  border-radius: 10px;
+  color: white;
+  background-color: #3b5bdb;
+  border: none;
+  padding: 0 20px;
+  cursor: pointer;
+}
+.small-container .tasks-container {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px;
+  border: 1px solid black;
+  margin-top: 20px;
+  overflow: hidden;
+}
+@media (max-width: 700px) {
+  .small-container .tasks-container {
+    flex-direction: column;
+  }
+  .small-container .tasks-container .not-complete {
+    border-right: none !important;
+    border-bottom: 1px solid black;
+    width: 100% !important;
+    /* display: block; */
+  }
+  .small-container .tasks-container .complete {
+    border-left: none !important;
+    border-top: 1px solid black;
+    width: 100% !important;
+    /* display: block; */
+  }
+}
+.small-container .tasks-container .not-complete {
+  display: flex;
+  flex-direction: column;
+  /* gap: 10px; */
+  width: 50%;
+  border-right: 1px solid black;
+  min-height: 250px;
+}
+.small-container .tasks-container .not-complete .header {
+  padding: 15px;
+  border-bottom: 2px solid #d4d5d7;
+  background-color: #edeff3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.small-container .tasks-container .not-complete .header span:last-child {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #9797eb6e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #585353;
+}
+.small-container .tasks-container .not-complete ul .not-found,
+.small-container .tasks-container .complete ul .not-found {
+  padding: 20px;
+  text-align: center;
+  margin-top: 50px;
+  width: 100%;
+}
+.small-container .tasks-container .not-complete ul {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  list-style: none;
+  padding: 0;
+}
+.small-container .tasks-container .not-complete ul li,
+.small-container .tasks-container .complete ul li {
+  padding: 20px;
+  border-bottom: 1px solid #e4e8ef;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.small-container .tasks-container .not-complete ul li .info,
+.small-container .tasks-container .complete ul li .info {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: 14px;
+}
+.small-container .tasks-container .not-complete ul li .info input[type="radio"],
+.small-container .tasks-container .complete ul li .info input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  border: none;
+}
+.small-container .tasks-container .not-complete ul li .del,
+.small-container .tasks-container .complete ul li .del {
+  cursor: pointer;
+}
+.small-container .tasks-container .complete {
+  display: flex;
+  flex-direction: column;
+  /* gap: 10px; */
+  width: 50%;
+  border-left: 1px solid black;
+  min-height: 250px;
+}
+.small-container .tasks-container .complete .header {
+  padding: 15px;
+  border-bottom: 2px solid #d4d5d7;
+  background-color: #edeff3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.small-container .tasks-container .complete .header span:last-child {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #9797eb6e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #585353;
+}
+.small-container .tasks-container .complete ul {
+  display: flex;
+  flex-direction: column;
+  /* gap: 30px; */
+  margin: 0;
+  list-style: none;
+  padding: 0;
+}
+.small-container .tasks-container .complete li {
+}
