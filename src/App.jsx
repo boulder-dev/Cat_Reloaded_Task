@@ -1,6 +1,5 @@
 import Task from "./components/Tasks";
 import "./app.css";
-import "./App.css";
 function App() {
   return (
     <>
