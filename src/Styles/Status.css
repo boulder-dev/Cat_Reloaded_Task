@@ -1,0 +1,45 @@
+/* This file contain styling for status container */
+
+.status {
+  display: flex;
+  flex-wrap: wrap;
+  border-radius: 10px;
+  margin: 15px 0;
+  justify-content: center;
+  gap: 20px;
+}
+.status span {
+  width: calc((100% / 3) - 14px);
+  padding: 20px;
+  border-radius: 50px;
+  background-color: red;
+  text-wrap: nowrap;
+  min-width: 230px;
+  display: flex;
+  justify-content: space-between;
+}
+.status span div:nth-child(2) {
+  color: black;
+}
+@media (max-width: 850px) {
+  .status span {
+    width: calc((100% / 2) - 10px);
+  }
+}
+@media (max-width: 560px) {
+  .status span {
+    width: 100%;
+  }
+}
+.status span:nth-child(1) {
+  background-color: #edeff3;
+  color: #3b5bdbb3;
+}
+.status span:nth-child(2) {
+  background-color: #1f7a5640;
+  color: #1f7a56cf;
+}
+.status span:nth-child(3) {
+  background-color: #9a5b123d;
+  color: #9a5b12ba;
+}

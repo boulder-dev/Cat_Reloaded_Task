@@ -1,0 +1,14 @@
+/* This is Styling for small-container element */
+.small-container .tasks-container {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px;
+  border: 1px solid black;
+  margin-top: 20px;
+  overflow: hidden;
+}
+@media (max-width: 700px) {
+  .small-container .tasks-container {
+    flex-direction: column;
+  }
+}
